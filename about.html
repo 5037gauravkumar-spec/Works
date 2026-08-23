@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — ShopEase</title>
+  <meta name="description" content="Learn about ShopEase — quality products and simple WhatsApp ordering.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Shop<span>Ease</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page-header">
+        <h1>About ShopEase</h1>
+        <p>Simple shopping. Quality products. Order in one click via WhatsApp.</p>
+      </div>
+
+      <div class="about-content">
+        <section class="about-section">
+          <h2>Who We Are</h2>
+          <p>ShopEase is a modern online store built for customers who want a fast, clear, and reliable way to order products. We focus on quality items, transparent pricing, and a checkout experience that goes straight to WhatsApp — so you can confirm details and payment the way that works best for you.</p>
+        </section>
+
+        <section class="about-section">
+          <h2>How Ordering Works</h2>
+          <ol class="steps-list">
+            <li><strong>Browse</strong> — Explore products on our site and add what you need to the cart. You can type exact quantities (not just +1 / −1).</li>
+            <li><strong>Checkout</strong> — Fill in your name, email, phone, address, business name (optional), and any notes.</li>
+            <li><strong>WhatsApp</strong> — Click “Place Order via WhatsApp”. A message with your full order and details opens automatically.</li>
+            <li><strong>Confirm</strong> — Send the message. We’ll reply to confirm stock, shipping, and payment.</li>
+          </ol>
+        </section>
+
+        <section class="about-section">
+          <h2>Why Shop With Us</h2>
+          <ul class="check-list">
+            <li>Professional, mobile-friendly store you can use on any device</li>
+            <li>Manual quantity entry — order exactly the number you need</li>
+            <li>All customer and order details sent together on WhatsApp</li>
+            <li>Free hosting on GitHub Pages — fast and reliable</li>
+            <li>No complicated online payment forced on the site; you decide after ordering</li>
+          </ul>
+        </section>
+
+        <section class="about-section">
+          <h2>Our Promise</h2>
+          <p>We aim to keep the experience simple and professional. If something is unclear or you need help with an order, reach out via the contact page or WhatsApp — we’re happy to help.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Shop<span>Ease</span></a>
+          <p>Your trusted online store for quality products. Order via WhatsApp for a smooth experience.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Shipping Info</a>
+          <a href="#">Returns</a>
+          <a href="#">FAQ</a>
+        </div>
+        <div class="footer-contact">
+          <h4>Get in Touch</h4>
+          <p>📧 hello@shopease.example</p>
+          <p>📱 +91 98765 43210</p>
+          <p>📍 India</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ShopEase. All rights reserved. Hosted on GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">₹0</strong>
+      </div>
+      <a href="checkout.html" class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</a>
+    </div>
+  </aside>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
